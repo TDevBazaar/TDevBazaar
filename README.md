@@ -37,6 +37,8 @@
 <div id="proyectos">
 <h2 >Algunos proyectos👨🏻‍💻</h2>
 https://barber3k.vercel.app/
+https://novamoda.vercel.app/
+https://studiodeve-cafeteria-bruma.vercel.app/
 <!--- stats (end) -->
 
 <!--- trophy (start) -->
