@@ -36,7 +36,7 @@
 <!-------------------------->
 <div id="proyectos">
 <h2 >Algunos proyectos👨🏻‍💻</h2>
-
+https://barber3k.vercel.app/
 <!--- stats (end) -->
 
 <!--- trophy (start) -->
